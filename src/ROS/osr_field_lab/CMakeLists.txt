@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(osr_field_lab)
+find_package(ament_cmake REQUIRED)
+install(FILES mars.launch.py mars.world prior.yaml prior.pgm sensors.xml DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS motion.py station.py goals.py DESTINATION lib/${PROJECT_NAME})
+ament_package()
