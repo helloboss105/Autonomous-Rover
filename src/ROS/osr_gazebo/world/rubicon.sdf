@@ -1,0 +1,15 @@
+<sdf version="1.6">
+  <world name="challenge">
+    
+    <scene>
+      <ambient>.4 .4 .4</ambient>
+      <sky></sky>
+    </scene>
+
+    <include>
+      <name>Rubicon</name>
+      <uri>model://rubicon</uri>
+    </include>
+
+  </world>
+</sdf>

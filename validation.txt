@@ -1,0 +1,5 @@
+PASS   model mass, mesh names, six wheel and four servo interfaces, XML and syntax
+PASS   signed straight and pivot kinematics through middle wheel odometry
+PASS   eight geometric inclines, prior omission and approximate grid connectivity with extra rock
+PASS   Q-table dimensions, blank frame and landmark registration
+Offline checks only. ROS, Gazebo dynamics, camera, SLAM and Nav2 need runtime tests.
