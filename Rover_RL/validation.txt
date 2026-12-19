@@ -1,0 +1,11 @@
+Largest fit residual (m) 0.0
+PASS blocked goals, known straight distance, street alignment, synthetic dark patch
+PASS unlisted rock forces detour and disappears on clearing
+PASS kinematic goal [6, 0] steps 161 error m 0.215
+PASS kinematic goal [13, 0] steps 189 error m 0.212
+PASS kinematic goal [20, 0] steps 177 error m 0.218
+PASS offline OSM renderer (synthetic geometry)
+Reached [6, 0] after 210 ticks on leg 1
+Reached [13, 0] after 184 ticks on leg 2
+Reached [20, 0] after 175 ticks on leg 3
+Replans 1 hold ticks 48 minimum centre to moving obstacle surface (m) 0.852

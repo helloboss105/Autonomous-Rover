@@ -1,0 +1,71 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 33; 41; 47
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Prior including exclusions
+      Enabled: true
+      Alpha: 0.7
+      Topic:
+        Value: /rl/prior
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Map
+      Name: Live SLAM
+      Enabled: true
+      Alpha: 0.3
+      Topic:
+        Value: /map
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/Path
+      Name: A star
+      Enabled: true
+      Color: 22; 65; 245
+      Line Style: Billboards
+      Line Width: 0.08
+      Topic:
+        Value: /rl/global_path
+    - Class: rviz_default_plugins/Path
+      Name: RL arc
+      Enabled: true
+      Color: 0; 225; 100
+      Line Style: Billboards
+      Line Width: 0.13
+      Topic:
+        Value: /rl/local_path
+    - Class: rviz_default_plugins/LaserScan
+      Name: Live LiDAR
+      Enabled: true
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+      Style: Points
+      Size (Pixels): 4
+      Color Transformer: FlatColor
+      Color: 230; 60; 10
+    - Class: rviz_default_plugins/Axes
+      Name: Rover
+      Enabled: true
+      Reference Frame: base_footprint
+      Length: 0.7
+      Radius: 0.06
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/PublishPoint
+      Topic:
+        Value: /clicked_point
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 38
+      X: 8
+      Y: 0
+      Angle: 0
